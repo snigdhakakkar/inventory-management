@@ -38,5 +38,8 @@ purchase_orders = load_json_file('purchase_orders.json')
 # Restocking orders submitted at runtime (in memory only, not loaded from JSON)
 submitted_orders = []
 
+# Tasks created at runtime from the Tasks modal (in memory only, not loaded from JSON)
+tasks = []
+
 # All data is now loaded from JSON files in the data/ directory
 # This allows for easier maintenance and updates of the sample data
